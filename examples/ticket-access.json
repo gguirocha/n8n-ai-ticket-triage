@@ -1,0 +1,6 @@
+{
+  "id": "TCK-1042",
+  "title": "Locked out of the ERP after password change",
+  "description": "Since this morning I can't log into the ERP. It says my account is locked. I need to issue invoices before 3pm.",
+  "requester": "finance"
+}

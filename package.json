@@ -1,0 +1,12 @@
+{
+  "name": "n8n-ai-ticket-triage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "n8n workflow: AI ticket triage with Claude, structured output and guardrails",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
